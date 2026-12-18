@@ -1,4 +1,4 @@
-# XConnect 🚀  
+# XConnect   
 XConnect is a full-stack real-time social media and live streaming platform built using a modular and scalable architecture. The system integrates REST APIs, WebRTC-based streaming, real-time communication, and media processing pipelines.
 
 ### Meeting 
